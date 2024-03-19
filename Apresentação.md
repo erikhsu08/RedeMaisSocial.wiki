@@ -1,7 +1,7 @@
-Proposta de tema de projeto
+## Proposta de tema de projeto
 O tema que propomos para o nosso projeto está fundamentado na plataforma (Rede + Social)². Essa plataforma tem como objetivo criar conexões entre voluntários que desejam prestar serviços de ajuda e pessoas que estão em busca desse tipo de assistência, bem como as Organizações Não Governamentais (ONGs) que atuam como intermediárias entre os voluntários e aqueles que necessitam de ajuda. Através da plataforma (Rede + Social)², voluntários e ONGs podem se cadastrar, exibindo seus perfis individuais, nos quais descrevem suas necessidades, capacidades e áreas de atuação.
 
-# Minicurrículo Erik
+## Minicurrículo Erik
 ### **Nome:** Erik Hsu
 ### **Objetivos:** 
 Buscar oportunidades em desenvolvimento de aplicativos para dispositivos Android.
@@ -21,7 +21,7 @@ Sou um estudante de Ciência da Computação na Universidade Presbiteriana Macke
 
 ***
 
-# Minicurrículo Thiago
+## Minicurrículo Thiago
 ### **Nome:** Thiago Toma
 ### **Objetivos:**
 Busco opurtunidades em qualquer área relacionada a desenvolvimento de software.
