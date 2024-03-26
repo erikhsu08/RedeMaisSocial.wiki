@@ -10,3 +10,5 @@
 
 ### Candidatura de voluntário a uma campanha
 ![Candidatura uma Campanha Diagrama](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/049c13df-6863-4b34-90ae-82632bed98df)
+
+### ONG revisa a candidatura
