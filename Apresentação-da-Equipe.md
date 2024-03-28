@@ -11,6 +11,8 @@ Tenho 21 anos e estou no quarto semestre do curso de Ciência da Computação na
 
 ### [Mateus Kenzo](https://github.com/MateusKen)
 _RA: 10400995_  
+Atualmente sou um estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie. Eu sempre gostei muito de mexer em computadores e outros eletrônicos, provavelmente por também gostar muito de jogar videogames, não apenas isso mas também, desde que eu comecei a cursar este curso tenho aprendido muito sobre como muitas coisas acontecem, hoje um assunto que pra mim era um hobbie está ganhando cada vez mais peso e
+valor na minha vida, e isso tem me dado muito mais ânimo e vontade de continuar aprendendo cada vez mais e mais sobre essa área.
 
 ### [Rodrigo Lima](https://github.com/RodrigoLime)
 _RA: 10401873_  
