@@ -7,7 +7,7 @@ Sou um estudante de Ciência da Computação na Universidade Presbiteriana Macke
 ### [Thiago Toma](https://github.com/Thiago279)
 _RA: 10400764_  
 
-Tenho 21 anos e estou no quarto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, não tenho experiência profissional na área, mas estou comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
+Tenho 21 anos e estou no quinto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, não tenho experiência profissional na área, mas estou comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
 
 ### [Mateus Kenzo](https://github.com/MateusKen)
 _RA: 10400995_  
