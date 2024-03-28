@@ -2,7 +2,7 @@
 ### [Erik Hsu](https://github.com/erikhsu08)
 _RA: 10403109_  
 
-Sou um estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, com a ambição de fazer uma contribuição positiva à sociedade. Estou comprometido em utilizar minhas habilidades em desenvolvimento de aplicativos, adquiridas ao longo do curso, para atender às necessidades da comunidade por meio das minhas ideias e projetos.
+Sou um estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, com a ambição de fazer uma contribuição positiva à sociedade. Atualmente, estou imerso no estudo do ambiente Android e seu desenvolvimento nativo, utilizando as linguagens Java e Kotlin. Estou comprometido em utilizar minhas habilidades em desenvolvimento de aplicativos para atender às necessidades da comunidade por meio das minhas ideias e projetos.
 
 ### [Thiago Toma](https://github.com/Thiago279)
 _RA: 10400764_  
