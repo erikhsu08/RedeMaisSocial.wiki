@@ -1,4 +1,4 @@
-Rede + Social 🤝
+**Rede + Social** 🤝
 
 * [**Home**](https://github.com/erikhsu08/RedeMaisSocial/wiki)
 * [**Equipe**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe)
