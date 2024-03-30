@@ -16,3 +16,4 @@ valor na minha vida, e isso tem me dado muito mais ânimo e vontade de continuar
 
 ### [Rodrigo Lima](https://github.com/RodrigoLime)
 _RA: 10401873_  
+Estudo Ciência da Computação na Universidade Presbiteriana Mackenzie e atualmente estou procurando estágios para começar minha jornada na área de tecnologia. Sempre gostei de computadores e jogos digitais e tenho um sonho de no futuro criar meu próprio jogo. Atualmente, além das matérias da faculdade, estou aprendendo linguagens como HTML, CSS, Javascript e suas bibliotecas React e React Native para desenvolver páginas web e aplicativos mobile.
