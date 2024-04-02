@@ -17,6 +17,8 @@ _OBS: Visualização apenas para perfis de ONGs_
 
 ## Listar Vagas
 A plataforma lista as vagas para campanhas disponíveis, especificando informações como nome da ONG, nome da Campanha, local, numero de participantes e causas apoiadas.
+_OBS: Visualização apenas para perfis de Voluntários_
+
 
 ![Lista de vagas](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/b31922d3-0999-4953-a2bf-0f8c2370dd04)
 
