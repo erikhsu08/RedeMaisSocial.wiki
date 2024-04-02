@@ -22,4 +22,9 @@ _OBS: Visualização apenas para perfis de Voluntários_
 
 ![Lista de vagas](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/b31922d3-0999-4953-a2bf-0f8c2370dd04)
 
+## Formulário da Candidatura
+A plataforma apresenta o formulário a ser preenchido pelo voluntário, que o preenchera com informações relevantes a sua candidatura além de anexos de seus documentos.
+_OBS: Visualização apenas para perfis de Voluntários_
+
+![Formulario - Candidatura](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/871b980a-8111-4fc5-b006-8a4d054e4b00)
 
