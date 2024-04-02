@@ -15,4 +15,9 @@ _OBS: Visualização apenas para perfis de ONGs_
 
 ![Avaliar Candidatura](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/10a619b9-1d59-4ace-ab72-864016ac2a82)
 
+## Listar Vagas
+A plataforma lista as vagas para campanhas disponíveis, especificando informações como nome da ONG, nome da Campanha, local, numero de participantes e causas apoiadas.
+
+![Lista de vagas](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/b31922d3-0999-4953-a2bf-0f8c2370dd04)
+
 
