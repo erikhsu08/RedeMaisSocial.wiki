@@ -9,7 +9,7 @@ _OBS: Visualização apenas para perfis de ONGs_
 
 ![Lista Candidaturas](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/75b50281-f540-4b42-9b95-8e10488e43c2)
 
-## Avaliar Candidaturas
+## Revisar Candidaturas
 As ONGs podem visualizar as informações dos voluntários que se candidataram, tais como suas causas, habilidades e outras informações relevantes. Além disso, é possível entrar em contato com o voluntário por meio do chat (canto superior direito) e optar se aceita ou não a candidatura.   
 _OBS: Visualização apenas para perfis de ONGs_
 
