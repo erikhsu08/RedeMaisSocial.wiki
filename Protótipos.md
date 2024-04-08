@@ -3,6 +3,11 @@ Tela onde ONGs poderão criar suas campanhas e publicá-las
 
 ![Criar campanha](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/1494c2db-9c91-46eb-a6cf-26531b28d75b)
 
+## Publicar Vaga
+Tela onde ONGs poderão criar vagas específicas para determinada campanha
+
+![Publica vaga](https://github.com/erikhsu08/RedeMaisSocial/assets/112708096/4601cf82-642f-4435-b8ff-43e7e4370726)
+
 ## Listar Candidaturas
 A plataforma lista os perfis das candidaturas de afiliação à ONG, indicando a cidade e estado de atuação do voluntário e sua habilidade principal.  
 _OBS: Visualização apenas para perfis de ONGs_
