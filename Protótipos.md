@@ -35,7 +35,7 @@ _OBS: Visualização apenas para perfis de Voluntários_
 
 ## MENU PRINCIPAL
 ### VOLUNTÁRIO
-![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/2ddd9de6-d5e0-4d43-9154-7c15976db03d)
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/9f4a31e2-148e-49d7-9143-7cbd0c5cfeca)
 ### ONG
 ![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/a737b1d1-58b3-4ed3-8d9a-96f4cbefe8e2)
 
