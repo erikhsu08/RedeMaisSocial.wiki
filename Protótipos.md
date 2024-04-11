@@ -40,3 +40,4 @@ _OBS: Visualização apenas para perfis de Voluntários_
 ![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/a737b1d1-58b3-4ed3-8d9a-96f4cbefe8e2)
 
 ## Menu de notificações
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/3f9efb56-2052-4581-b06c-1cd80e6e7a9e)
