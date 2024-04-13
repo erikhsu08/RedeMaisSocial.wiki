@@ -41,3 +41,10 @@ _OBS: Visualização apenas para perfis de Voluntários_
 
 ## Menu de notificações
 ![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/3f9efb56-2052-4581-b06c-1cd80e6e7a9e)
+
+## Cadastros
+### VOLUNTÁRIO
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/d058de5e-050e-41d9-9f41-63a2f9596c31)
+
+### ONG
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/0d23efe5-1fa0-4260-8a53-847601a5971a)
