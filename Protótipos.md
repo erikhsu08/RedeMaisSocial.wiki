@@ -44,7 +44,7 @@ _OBS: Visualização apenas para perfis de Voluntários_
 
 ## Cadastros
 ### VOLUNTÁRIO
-<img width="199" alt="Screenshot 2024-04-13 at 17 14 58" src="https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/49b556fb-193e-470f-aaa1-2260033e4e02">
+<img width="300" alt="Screenshot 2024-04-13 at 17 14 58" src="https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/232eb2d4-e99b-4713-8cf5-a18852ac03fd">
 
 ### ONG
 <img width="197" alt="Screenshot 2024-04-13 at 17 15 11" src="https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/a4051e1d-a617-40b8-8eb6-7231bc954566">
