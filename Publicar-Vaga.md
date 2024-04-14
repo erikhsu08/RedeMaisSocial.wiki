@@ -1,3 +1,3 @@
 **Tela onde ONGs poderão criar vagas específicas para determinada campanha**  
 
-![image](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/5a22b9fe-6db5-4e9f-8b88-d3ec492ccbb5)
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/f9f7b2a7-3f0d-4c02-97e9-cb2896cd0dd6)
