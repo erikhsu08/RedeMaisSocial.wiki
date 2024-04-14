@@ -22,6 +22,6 @@
 * [**📱Revisar Candidaturas**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Revisar-Candidaturas)
 * [**📱Listar Vagas**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Listar-Vagas)
 * [**📱Formulário de Candidatura**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Formul%C3%A1rio-de-Candidatura)
-* [**📱Menu Principal**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Formul%C3%A1rio-de-Candidatura)
+* [**📱Menu Principal**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Menu-principal-ONG-Voluntario)
 * [**📱Menu de Notificações**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Menu-de-Notifica%C3%A7%C3%B5es)
 * [**📱Tela de Cadastros**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Tela-de-Cadastros)
