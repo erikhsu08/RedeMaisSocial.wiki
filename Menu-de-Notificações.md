@@ -1,1 +1,1 @@
-![image](https://github.com/erikhsu08/RedeMaisSocial/assets/111096802/548b518e-eb00-4d31-943e-fdda0c06ffc3)
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/83241823/d87a4d9b-d283-47a5-8a5f-f5d674f37db3)
