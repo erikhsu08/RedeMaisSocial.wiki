@@ -1,12 +1,16 @@
 # Rede + Social 🤝
 
+**Sobre nós**
 * [**🏡Home**](https://github.com/erikhsu08/RedeMaisSocial/wiki)
 * [**👨‍💻Equipe**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe)
 
 
 ***
-
+**Diagramas**
 * [**📊Diagrama de Casos de Uso**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Diagrama-de-Casos-de-Uso)
+
+***
+**Abordagens de Negócio**
 * [**📝Lista de Atividades de Negócio**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 * [**⚙️Processos do Negócio**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Processos-do-Neg%C3%B3cio)
 
