@@ -16,7 +16,7 @@
 
 ***
 ## **Protótipos**
-* [**📱Login e Cadastros**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Tela-de-Cadastros)
+* [**📱Login e Cadastros**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Login-e-Cadastros)
 * [**📱Criar Campanha**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Criar-Campanha)
 * [**📱Publicar Vaga**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Publicar-Vaga)
 * [**📱Listar Candidaturas**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Listar-Candidaturas)
