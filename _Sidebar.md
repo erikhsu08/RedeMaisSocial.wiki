@@ -8,6 +8,8 @@
 ***
 ## **Diagramas**
 * [**📊Diagrama de Casos de Uso**](https://github.com/erikhsu08/RedeMaisSocial/wiki/Diagrama-de-Casos-de-Uso)
+* [**Diagrama de Sequência - Publicar Vagas**](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Detalhado%20Completo.drawio.png)
+* [**Diagrama de Sequência - Candidatar-se a Campanha**](https://github.com/erikhsu08/projetosoftware/blob/f8efc7ff7279dea13b75e0aec2399dc127bae522/Diagrama%20de%20sequencia.drawio.png)
 
 ***
 ## **Abordagens de Negócio**
