@@ -13,6 +13,7 @@
 * Se candidata para vagas de voluntário afiliado de uma ONG
 * Consulta campanhas disponíveis da ONG
 * Se inscreve em campanhas da ONG
+* Ao final da campanha o candidato pode submeter um formulário de feedbacks sobre o evento
 
 ## Rede + Social
 * Avalia o cadastro da ONG na plataforma
