@@ -16,3 +16,7 @@
 
 ### ONG revisa a candidatura
 ![Revisar candidatura Diagrama (1)](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/0add30db-a981-4732-8c48-2d25227d8a64)
+
+### Voluntário dá feedback sobre a campanha
+![image](https://github.com/erikhsu08/RedeMaisSocial/assets/54600427/db6ec60a-9b68-408a-b192-801fc86e4d5a)
+
